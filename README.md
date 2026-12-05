@@ -2,7 +2,7 @@
 
 A from-scratch derivation of the mathematics behind neural networks. Every proof is built from the one before it. No skipped steps.
 
-**Live version:** [nn-proofs](https://noosforge.github.io/nn-proofs/)
+**Live version:** [nn-proofs](https://noosforge.github.io/nn_proofs/proofs/)
 
 ## What This Is
 
